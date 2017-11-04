@@ -4,3 +4,6 @@
 
 ### 制約事項
 Chrome でしか動作しません。
+
+### 結果一覧
+[こちら](https://github.com/somewhereCD/assessment/wiki/Results)
